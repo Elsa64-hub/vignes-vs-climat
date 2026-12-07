@@ -57,7 +57,7 @@ Répartition des cépages et recommandations territoriales
 
 8. Dashboard interactif
 
-[Consulter le dashboard interactif sur Looker Studio] https://datastudio.google.com/reporting/81bd11fd-fb18-489b-b90d-84df737e7cea
+Consulter le dashboard interactif sur Looker Studio : https://datastudio.google.com/reporting/81bd11fd-fb18-489b-b90d-84df737e7cea
 
 9. Auteur
 
